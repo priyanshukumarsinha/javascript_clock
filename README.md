@@ -1,25 +1,18 @@
-# JAVASCRIPT CLOCK
-A basic digital clock for your browser made with Vannila JS
+# JavaScript Clock
 
-Hosted here :- https://javasriptclock.netlify.app/
+An analogue clock drawn on a canvas in plain JavaScript.
 
-**Screenshot** :-
+- **See it:** [javasriptclock.netlify.app](https://javasriptclock.netlify.app/)
+- **Built in:** 2021, as a first JavaScript project
 
-<img src ="https://github.com/PriyanshuKumarSinha/javascript_clock/blob/main/project_screenshot_desktop.png"></img>
-<img width = "300px" src ="https://github.com/PriyanshuKumarSinha/javascript_clock/blob/main/project_screenshot_mobile.jpg"></img>
-<img width = "300px" src ="https://github.com/PriyanshuKumarSinha/javascript_clock/blob/main/project_screenshot_mobile.jpg"></img>
+<img src="project_screenshot_desktop.png" alt="The clock on a desktop">
 
+## How it works
 
-## Developed With
-- Vanilla JS 
-- HTML and a little of CSS
-- Canvas - to draw clock and hands to display time
-- Date object - to get current time
+- The `Date` object gives the time on your device.
+- Each hand's angle is turned into x and y positions with `Math.sin` and `Math.cos`.
+- `requestAnimationFrame` redraws the clock for every frame.
 
-All suggestions and feedback are welcome!😃
-(please update it on feedback.md, Thank you!)
+## Run it
 
-## Author 
-Priyanshu Kumar Sinha
-
-### Thank you for your time reading this
+Download the project and open `index.html` in a browser. There is nothing to install.
